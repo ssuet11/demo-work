@@ -52,11 +52,11 @@ src/
 
 1. Clone the repository:
     ```sh
-    git clone https://github.com/samrasaeed15/sora-union-assessment.git
+    git clone https://github.com/ssuet11/demo-work
     ```
 2. Navigate to the project directory:
     ```sh
-    cd sora-union-assessment
+    cd demo-work
     ```
 3. Install the dependencies:
     ```sh
